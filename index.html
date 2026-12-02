@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Synthetic Signals</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand-mark">SS</div>
+    <div><h1>Synthetic Signals</h1><p>Tableau de bord pédagogique · H4</p></div>
+  </header>
+  <main>
+    <section class="notice">
+      <strong>Mode démonstration</strong>
+      <p>Les cours et signaux affichés sont simulés. Cette application ne reçoit pas les prix réels de Deriv et ne donne pas de conseil financier.</p>
+    </section>
+    <section class="panel">
+      <div class="section-heading"><h2>Marchés suivis</h2><span class="pill">H4</span></div>
+      <div id="markets" class="markets"></div>
+      <div class="actions">
+        <button id="refreshBtn">Générer des données de démonstration</button>
+        <button id="notifyBtn" class="secondary">Activer les notifications</button>
+      </div>
+      <p id="status" class="status" aria-live="polite">Prêt. Les données sont fictives.</p>
+    </section>
+    <section class="panel">
+      <h2>Derniers signaux simulés</h2>
+      <div id="signals" class="signals"><p class="empty">Aucun signal pour le moment. Lance une simulation.</p></div>
+    </section>
+  </main>
+  <footer>Version de départ · Aucun ordre n'est envoyé à un courtier.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
